@@ -239,6 +239,14 @@
         "[Dev Letter] Anti-Cheat Update - Combating Cheat Distribution and Ban Evasion"
       ],
       "url": "https://store.steampowered.com/news/app/578080"
+    },
+    {
+      "date_detected": "2026-12-01T09:47:23.777749+00:00",
+      "article_date": "2026-12-01T06:00:01+00:00",
+      "titles": [
+        "Patch Notes - Update 44.2"
+      ],
+      "url": "https://store.steampowered.com/news/app/578080"
     }
   ],
   "Apex Legends": [
@@ -2862,6 +2870,14 @@
         "Diablo Immortal v5.1.4"
       ],
       "url": "https://news.blizzard.com/en-us/diablo-immortal"
+    },
+    {
+      "date_detected": "2026-12-01T09:47:19.752223+00:00",
+      "article_date": "2026-11-30T19:05:56+00:00",
+      "titles": [
+        "Diablo Immortal v5.1.5"
+      ],
+      "url": "https://news.blizzard.com/en-us/diablo-immortal"
     }
   ],
   "DOOM 2016": [
@@ -5117,6 +5133,14 @@
       "article_date": "2026-11-26T14:06:26+00:00",
       "titles": [
         "Hotfix 1.0.31"
+      ],
+      "url": "https://store.steampowered.com/news/app/892970"
+    },
+    {
+      "date_detected": "2026-12-01T09:47:28.609865+00:00",
+      "article_date": "2026-11-30T14:52:30+00:00",
+      "titles": [
+        "Hotfix 1.0.32"
       ],
       "url": "https://store.steampowered.com/news/app/892970"
     }
