@@ -1215,6 +1215,14 @@
         "Public Test Client - Update 1.6.0.0 - Blood and Ice Expansion"
       ],
       "url": "https://store.steampowered.com/news/app/1172710"
+    },
+    {
+      "date_detected": "2026-12-03T20:56:10.362268+00:00",
+      "article_date": "2026-12-03T14:06:55+00:00",
+      "titles": [
+        "Dune: Awakening - Hotfix 1.6.0.1 Patch Notes"
+      ],
+      "url": "https://store.steampowered.com/news/app/1172710"
     }
   ],
   "Final Fantasy XIV": [
@@ -1555,6 +1563,14 @@
         "Marvel Rivals Version 20261126 Patch Notes"
       ],
       "url": "https://store.steampowered.com/news/app/2767030"
+    },
+    {
+      "date_detected": "2026-12-03T20:56:13.681615+00:00",
+      "article_date": "2026-12-03T08:22:58+00:00",
+      "titles": [
+        "Marvel Rivals Version 20261203 Patch Notes"
+      ],
+      "url": "https://store.steampowered.com/news/app/2767030"
     }
   ],
   "Battlefield 6": [
@@ -1827,6 +1843,14 @@
       "article_date": "2026-11-25T16:02:54+00:00",
       "titles": [
         "BATTLEFIELD 6 GAME UPDATE 2.1.2.5"
+      ],
+      "url": "https://store.steampowered.com/news/app/2807960"
+    },
+    {
+      "date_detected": "2026-12-03T20:56:05.559101+00:00",
+      "article_date": "2026-12-03T16:00:36+00:00",
+      "titles": [
+        "Battlefield 6 - Community Update - Snow Hits the Strip"
       ],
       "url": "https://store.steampowered.com/news/app/2807960"
     }
@@ -2214,6 +2238,14 @@
       "article_date": "2026-12-01T13:01:32+00:00",
       "titles": [
         "Minecraft 26.4 Pre-Release 3"
+      ],
+      "url": "https://www.minecraft.net/en-us/articles"
+    },
+    {
+      "date_detected": "2026-12-03T20:56:01.075682+00:00",
+      "article_date": "2026-12-03T12:29:10+00:00",
+      "titles": [
+        "Minecraft 26.4 Release Candidate 1"
       ],
       "url": "https://www.minecraft.net/en-us/articles"
     }
@@ -3330,6 +3362,14 @@
         "Update Summary (Ver.1.042.00.03)"
       ],
       "url": "https://store.steampowered.com/news/app/2246340"
+    },
+    {
+      "date_detected": "2026-12-03T20:56:14.421349+00:00",
+      "article_date": "2026-12-03T10:00:08+00:00",
+      "titles": [
+        "Update Summary (Ver.1.043.00.00)"
+      ],
+      "url": "https://store.steampowered.com/news/app/2246340"
     }
   ],
   "Elden Ring Nightreign": [
@@ -4263,6 +4303,14 @@
         "Series 7 Patch Notes - November 2nd"
       ],
       "url": "https://store.steampowered.com/news/app/2483190"
+    },
+    {
+      "date_detected": "2026-12-03T20:56:20.506691+00:00",
+      "article_date": "2026-12-03T20:41:45+00:00",
+      "titles": [
+        "Forza Horizon 6 Anti-Cheat Update"
+      ],
+      "url": "https://store.steampowered.com/news/app/2483190"
     }
   ],
   "Meccha Chameleon": [
@@ -4909,6 +4957,14 @@
       "article_date": "2026-10-23T21:51:02+00:00",
       "titles": [
         "Hearthstone v37.0.255790"
+      ],
+      "url": "https://hearthstone.blizzard.com/en-us/news/patchnotes"
+    },
+    {
+      "date_detected": "2026-12-03T20:56:12.359752+00:00",
+      "article_date": "2026-12-02T01:25:16+00:00",
+      "titles": [
+        "Hearthstone v37.2.258741"
       ],
       "url": "https://hearthstone.blizzard.com/en-us/news/patchnotes"
     }
