@@ -3898,6 +3898,14 @@
         "Update 2.4.2: A Taste of the Festive Season"
       ],
       "url": "https://store.steampowered.com/news/app/1407200"
+    },
+    {
+      "date_detected": "2026-12-04T10:34:52.209445+00:00",
+      "article_date": "2026-12-04T09:55:14+00:00",
+      "titles": [
+        "Holiday Ops 2027: EU and NA Server Update"
+      ],
+      "url": "https://store.steampowered.com/news/app/1407200"
     }
   ],
   "World of Warcraft": [
@@ -4489,6 +4497,14 @@
         "UpDate 4.3.0 Dark Deception Collaboration"
       ],
       "url": "https://store.steampowered.com/news/app/4704690"
+    },
+    {
+      "date_detected": "2026-12-04T10:34:53.173126+00:00",
+      "article_date": "2026-12-04T09:06:19+00:00",
+      "titles": [
+        "UPDATE4.4.0"
+      ],
+      "url": "https://store.steampowered.com/news/app/4704690"
     }
   ],
   "Slay the Spire 2": [
@@ -4899,6 +4915,14 @@
       "article_date": "2026-11-27T12:07:36+00:00",
       "titles": [
         "Community Update No.14: Plans and Looking into 2027"
+      ],
+      "url": "https://store.steampowered.com/news/app/236390"
+    },
+    {
+      "date_detected": "2026-12-04T10:34:53.709588+00:00",
+      "article_date": "2026-12-04T09:04:20+00:00",
+      "titles": [
+        "Update 2.61.0.63"
       ],
       "url": "https://store.steampowered.com/news/app/236390"
     }
@@ -5471,6 +5495,14 @@
       "article_date": "2026-12-02T08:00:24+00:00",
       "titles": [
         "[Notice] Patch Notes | Dec. 2"
+      ],
+      "url": "https://store.steampowered.com/news/app/3393110"
+    },
+    {
+      "date_detected": "2026-12-04T10:34:54.961059+00:00",
+      "article_date": "2026-12-04T09:49:42+00:00",
+      "titles": [
+        "[Notice] Client Patch (Dec 4)"
       ],
       "url": "https://store.steampowered.com/news/app/3393110"
     }
