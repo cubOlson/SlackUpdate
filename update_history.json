@@ -981,6 +981,14 @@
         "Store Update 2.8.0"
       ],
       "url": "https://store.steampowered.com/news/app/1808500"
+    },
+    {
+      "date_detected": "2026-12-09T05:23:45.089799+00:00",
+      "article_date": "2026-12-08T10:01:52+00:00",
+      "titles": [
+        "Live Update 2.9.0"
+      ],
+      "url": "https://store.steampowered.com/news/app/1808500"
     }
   ],
   "Dune: Awakening": [
@@ -1861,6 +1869,14 @@
         "BATTLEFIELD 6 GAME UPDATE 2.1.3.0"
       ],
       "url": "https://store.steampowered.com/news/app/2807960"
+    },
+    {
+      "date_detected": "2026-12-09T05:23:45.616149+00:00",
+      "article_date": "2026-12-08T16:01:38+00:00",
+      "titles": [
+        "Battlefield 6 | REDSEC Season 5 Frozen Aces Live Now"
+      ],
+      "url": "https://store.steampowered.com/news/app/2807960"
     }
   ],
   "Path of Exile": [
@@ -1959,6 +1975,14 @@
       "article_date": "2026-07-20T23:13:36+00:00",
       "titles": [
         "Counter-Strike 2 Update"
+      ],
+      "url": "https://store.steampowered.com/news/app/730"
+    },
+    {
+      "date_detected": "2026-12-09T05:23:44.354838+00:00",
+      "article_date": "2026-12-08T17:21:42+00:00",
+      "titles": [
+        "Playoffs at the PGL Singapore Major"
       ],
       "url": "https://store.steampowered.com/news/app/730"
     }
@@ -2264,6 +2288,14 @@
         "Minecraft 26.4 Release Candidate 2"
       ],
       "url": "https://www.minecraft.net/en-us/articles"
+    },
+    {
+      "date_detected": "2026-12-09T05:23:41.891225+00:00",
+      "article_date": "2026-12-08T09:55:40+00:00",
+      "titles": [
+        "Minecraft: Java Edition 26.4"
+      ],
+      "url": "https://www.minecraft.net/en-us/articles"
     }
   ],
   "Fortnite": [
@@ -2474,6 +2506,14 @@
       "article_date": "2026-10-22T10:06:54+00:00",
       "titles": [
         "Cyberpunk 2077's Edgerunners 2 Update (2.5) is out now!"
+      ],
+      "url": "https://store.steampowered.com/news/app/1091500"
+    },
+    {
+      "date_detected": "2026-12-09T05:23:43.880760+00:00",
+      "article_date": "2026-12-08T11:11:12+00:00",
+      "titles": [
+        "Patch 2.51 hits Cyberpunk 2077!"
       ],
       "url": "https://store.steampowered.com/news/app/1091500"
     }
@@ -2900,6 +2940,14 @@
         "10.3.1 | Bugfix Patch"
       ],
       "url": "https://store.steampowered.com/news/app/381210"
+    },
+    {
+      "date_detected": "2026-12-09T05:23:46.641130+00:00",
+      "article_date": "2026-12-08T16:00:46+00:00",
+      "titles": [
+        "10.3.2 | Bugfix Patch"
+      ],
+      "url": "https://store.steampowered.com/news/app/381210"
     }
   ],
   "Destiny 2": [
@@ -3242,6 +3290,14 @@
       "article_date": "2026-08-12T12:05:35+00:00",
       "titles": [
         "HELLDIVERS 2 Devoid of Liberty Update Out Now"
+      ],
+      "url": "https://store.steampowered.com/news/app/553850"
+    },
+    {
+      "date_detected": "2026-12-09T05:23:49.949269+00:00",
+      "article_date": "2026-12-08T13:05:51+00:00",
+      "titles": [
+        "Invasion of the Automatons in HELLDIVERS™ 2’s Wings of Annihilation Major Update"
       ],
       "url": "https://store.steampowered.com/news/app/553850"
     }
@@ -4087,6 +4143,16 @@
         "League of Legends Patch 26.23 Notes",
         "League of Legends Patch 26.23 Notes Winter map returns, balance updates galore, and a little musical Mayhem.",
         "League of Legends Patch 26.22 Notes Patch 26.22 is at the top of the charts. K/DA is starting fires, Mel got a midscope, and plenty of changes are in for SR, Mayhem, and Classic."
+      ],
+      "url": "https://www.leagueoflegends.com/en-us/news/tags/patch-notes/"
+    },
+    {
+      "date_detected": "2026-12-09T05:23:43.188566+00:00",
+      "article_date": "2026-12-08T19:00:00+00:00",
+      "titles": [
+        "League of Legends Patch 26.24 Notes",
+        "League of Legends Patch 26.24 Notes Welcome to the last patch of 2026!",
+        "League of Legends Patch 26.23 Notes Winter map returns, balance updates galore, and a little musical Mayhem."
       ],
       "url": "https://www.leagueoflegends.com/en-us/news/tags/patch-notes/"
     }
@@ -5165,6 +5231,14 @@
         "Mortal Shell 2 Hotfix: Nov 16, 2026"
       ],
       "url": "https://store.steampowered.com/news/app/2584270"
+    },
+    {
+      "date_detected": "2026-12-09T05:23:56.931533+00:00",
+      "article_date": "2026-12-08T18:00:20+00:00",
+      "titles": [
+        "Mortal Shell 2 - Hotfix 3. Dec 8, 2026"
+      ],
+      "url": "https://store.steampowered.com/news/app/2584270"
     }
   ],
   "Project Zomboid": [
@@ -5213,6 +5287,14 @@
       "article_date": "2026-11-09T14:04:15+00:00",
       "titles": [
         "42.22.2 STABLE Released"
+      ],
+      "url": "https://store.steampowered.com/news/app/108600"
+    },
+    {
+      "date_detected": "2026-12-09T05:23:57.410260+00:00",
+      "article_date": "2026-12-08T18:34:32+00:00",
+      "titles": [
+        "Update on Build 41 and ‘back-up’ betas"
       ],
       "url": "https://store.steampowered.com/news/app/108600"
     }
@@ -5271,6 +5353,14 @@
       "article_date": "2026-11-18T07:08:22+00:00",
       "titles": [
         "Patch Notes-v1.1.3973445.0"
+      ],
+      "url": "https://store.steampowered.com/news/app/4126040"
+    },
+    {
+      "date_detected": "2026-12-09T05:23:57.610640+00:00",
+      "article_date": "2026-12-08T15:09:14+00:00",
+      "titles": [
+        "Season 2: Echoes of the Singing Sea, Part I – December 10 Update Notice"
       ],
       "url": "https://store.steampowered.com/news/app/4126040"
     }
@@ -5543,6 +5633,14 @@
       "article_date": "2026-12-04T09:49:42+00:00",
       "titles": [
         "[Notice] Client Patch (Dec 4)"
+      ],
+      "url": "https://store.steampowered.com/news/app/3393110"
+    },
+    {
+      "date_detected": "2026-12-09T05:23:58.318405+00:00",
+      "article_date": "2026-12-09T05:00:36+00:00",
+      "titles": [
+        "[Notice] Patch Notes | Dec 8 (PST) / Dec 9 (CET)"
       ],
       "url": "https://store.steampowered.com/news/app/3393110"
     }
