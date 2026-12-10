@@ -699,6 +699,14 @@
         "Competitive Integrity Update: Modified PlayStation 4 Consoles"
       ],
       "url": "https://store.steampowered.com/news/app/1172470"
+    },
+    {
+      "date_detected": "2026-12-10T09:17:14.126434+00:00",
+      "article_date": "2026-12-09T21:08:35+00:00",
+      "titles": [
+        "Apex Legends: Latest Update - 12/09/2026"
+      ],
+      "url": "https://store.steampowered.com/news/app/1172470"
     }
   ],
   "Arc Raiders": [
@@ -5031,6 +5039,14 @@
         "Update 2.61.0.63"
       ],
       "url": "https://store.steampowered.com/news/app/236390"
+    },
+    {
+      "date_detected": "2026-12-10T09:17:25.461095+00:00",
+      "article_date": "2026-12-09T12:23:40+00:00",
+      "titles": [
+        "Update 2.61.0.67"
+      ],
+      "url": "https://store.steampowered.com/news/app/236390"
     }
   ],
   "Hearthstone": [
@@ -5661,6 +5677,16 @@
         "A Grand Day for a Repentance+ Update!"
       ],
       "url": "https://store.steampowered.com/news/app/250900"
+    }
+  ],
+  "Warframe": [
+    {
+      "date_detected": "2026-12-10T09:17:25.232585+00:00",
+      "article_date": "2026-12-09T16:36:48+00:00",
+      "titles": [
+        "Warframe: Tau - Free Update Available Now"
+      ],
+      "url": "https://store.steampowered.com/news/app/230410"
     }
   ]
 }
