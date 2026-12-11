@@ -707,6 +707,14 @@
         "Apex Legends: Latest Update - 12/09/2026"
       ],
       "url": "https://store.steampowered.com/news/app/1172470"
+    },
+    {
+      "date_detected": "2026-12-11T10:49:29.500098+00:00",
+      "article_date": "2026-12-11T00:55:30+00:00",
+      "titles": [
+        "Apex Legends: Latest Update 12/10/2026"
+      ],
+      "url": "https://store.steampowered.com/news/app/1172470"
     }
   ],
   "Arc Raiders": [
@@ -1239,6 +1247,14 @@
         "Dune: Awakening - Hotfix 1.6.0.1 Patch Notes"
       ],
       "url": "https://store.steampowered.com/news/app/1172710"
+    },
+    {
+      "date_detected": "2026-12-11T10:49:35.094887+00:00",
+      "article_date": "2026-12-10T11:44:30+00:00",
+      "titles": [
+        "Dune: Awakening - Hotfix 1.6.0.2 Patch Notes"
+      ],
+      "url": "https://store.steampowered.com/news/app/1172710"
     }
   ],
   "Final Fantasy XIV": [
@@ -1585,6 +1601,14 @@
       "article_date": "2026-12-03T08:22:58+00:00",
       "titles": [
         "Marvel Rivals Version 20261203 Patch Notes"
+      ],
+      "url": "https://store.steampowered.com/news/app/2767030"
+    },
+    {
+      "date_detected": "2026-12-11T10:49:37.906101+00:00",
+      "article_date": "2026-12-10T10:14:01+00:00",
+      "titles": [
+        "Season 11.5: Dracula Joins the Roster // Dev Vision Vol. 24 | Marvel Rivals"
       ],
       "url": "https://store.steampowered.com/news/app/2767030"
     }
@@ -2304,6 +2328,14 @@
         "Minecraft: Java Edition 26.4"
       ],
       "url": "https://www.minecraft.net/en-us/articles"
+    },
+    {
+      "date_detected": "2026-12-11T10:49:29.383525+00:00",
+      "article_date": "2026-12-10T10:08:56+00:00",
+      "titles": [
+        "Minecraft 26.4.1 Release Candidate 1"
+      ],
+      "url": "https://www.minecraft.net/en-us/articles"
     }
   ],
   "Fortnite": [
@@ -2954,6 +2986,14 @@
       "article_date": "2026-12-08T16:00:46+00:00",
       "titles": [
         "10.3.2 | Bugfix Patch"
+      ],
+      "url": "https://store.steampowered.com/news/app/381210"
+    },
+    {
+      "date_detected": "2026-12-11T10:49:33.428736+00:00",
+      "article_date": "2026-12-10T16:03:39+00:00",
+      "titles": [
+        "Live Balance Update | December 10, 2026"
       ],
       "url": "https://store.steampowered.com/news/app/381210"
     }
@@ -4677,6 +4717,14 @@
         "Beta Patch Notes - v0.114.0"
       ],
       "url": "https://store.steampowered.com/news/app/2868840"
+    },
+    {
+      "date_detected": "2026-12-11T10:49:42.399465+00:00",
+      "article_date": "2026-12-11T00:58:19+00:00",
+      "titles": [
+        "Beta Patch Notes - v0.115.0"
+      ],
+      "url": "https://store.steampowered.com/news/app/2868840"
     }
   ],
   "War Thunder": [
@@ -5047,6 +5095,14 @@
         "Update 2.61.0.67"
       ],
       "url": "https://store.steampowered.com/news/app/236390"
+    },
+    {
+      "date_detected": "2026-12-11T10:49:42.705681+00:00",
+      "article_date": "2026-12-10T15:59:47+00:00",
+      "titles": [
+        "Update 2.61.0.69 and a Server Update"
+      ],
+      "url": "https://store.steampowered.com/news/app/236390"
     }
   ],
   "Hearthstone": [
@@ -5203,6 +5259,14 @@
       "article_date": "2026-11-23T15:00:29+00:00",
       "titles": [
         "Ask Shadow Anything——Season Aurora Edition"
+      ],
+      "url": "https://store.steampowered.com/news/app/2507950"
+    },
+    {
+      "date_detected": "2026-12-11T10:49:43.019461+00:00",
+      "article_date": "2026-12-10T13:00:47+00:00",
+      "titles": [
+        "Cozy Winter Is Coming & Mid-Season Balance Adjustments"
       ],
       "url": "https://store.steampowered.com/news/app/2507950"
     }
@@ -5487,6 +5551,14 @@
         "WARDOGS | Minor Patch 0.32"
       ],
       "url": "https://store.steampowered.com/news/app/1867240"
+    },
+    {
+      "date_detected": "2026-12-11T10:49:44.024260+00:00",
+      "article_date": "2026-12-10T10:00:14+00:00",
+      "titles": [
+        "WARDOGS | Minor Patch 0.3.3"
+      ],
+      "url": "https://store.steampowered.com/news/app/1867240"
     }
   ],
   "The Witcher 3": [
@@ -5657,6 +5729,14 @@
       "article_date": "2026-12-09T05:00:36+00:00",
       "titles": [
         "[Notice] Patch Notes | Dec 8 (PST) / Dec 9 (CET)"
+      ],
+      "url": "https://store.steampowered.com/news/app/3393110"
+    },
+    {
+      "date_detected": "2026-12-11T10:49:44.522030+00:00",
+      "article_date": "2026-12-10T12:52:13+00:00",
+      "titles": [
+        "[Notice] Client Patch: Dec 10"
       ],
       "url": "https://store.steampowered.com/news/app/3393110"
     }
