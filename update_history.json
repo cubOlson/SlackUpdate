@@ -2640,6 +2640,14 @@
         "Admin Is Out For Summer Break!"
       ],
       "url": "https://www.innersloth.com/news/"
+    },
+    {
+      "date_detected": "2026-12-12T10:54:33.687156+00:00",
+      "article_date": "2026-12-11T21:00:24+00:00",
+      "titles": [
+        "Bean In Review - 2026 Recap"
+      ],
+      "url": "https://store.steampowered.com/news/app/945360"
     }
   ],
   "Among Us 3D": [
@@ -5443,6 +5451,14 @@
         "Season 2: Echoes of the Singing Sea, Part I – December 10 Update Notice"
       ],
       "url": "https://store.steampowered.com/news/app/4126040"
+    },
+    {
+      "date_detected": "2026-12-12T10:54:44.040116+00:00",
+      "article_date": "2026-12-12T02:56:11+00:00",
+      "titles": [
+        "Patch Notes-v1.2.4168523"
+      ],
+      "url": "https://store.steampowered.com/news/app/4126040"
     }
   ],
   "Valheim": [
@@ -5737,6 +5753,14 @@
       "article_date": "2026-12-10T12:52:13+00:00",
       "titles": [
         "[Notice] Client Patch: Dec 10"
+      ],
+      "url": "https://store.steampowered.com/news/app/3393110"
+    },
+    {
+      "date_detected": "2026-12-12T10:54:44.576147+00:00",
+      "article_date": "2026-12-11T14:20:03+00:00",
+      "titles": [
+        "[Notice] Important Update on Strengthened RMT Enforcement Measures"
       ],
       "url": "https://store.steampowered.com/news/app/3393110"
     }
