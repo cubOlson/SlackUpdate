@@ -3834,6 +3834,14 @@
         "Patch Version 1.0.30000 Now Live"
       ],
       "url": "https://store.steampowered.com/news/app/1030300"
+    },
+    {
+      "date_detected": "2026-12-14T09:25:11.033094+00:00",
+      "article_date": "2026-12-14T08:45:30+00:00",
+      "titles": [
+        "Patch Version 1.1.33404 Now Live"
+      ],
+      "url": "https://store.steampowered.com/news/app/1030300"
     }
   ],
   "Stardew Valley": [
@@ -4413,6 +4421,14 @@
       "article_date": "2026-11-04T07:16:27+00:00",
       "titles": [
         "V7.2 Known Issues & Update"
+      ],
+      "url": "https://genshin.hoyoverse.com/en/news/"
+    },
+    {
+      "date_detected": "2026-12-14T09:25:06.376642+00:00",
+      "article_date": "2026-12-14T03:10:06+00:00",
+      "titles": [
+        "Version 7.3 Update Maintenance Preview"
       ],
       "url": "https://genshin.hoyoverse.com/en/news/"
     }
