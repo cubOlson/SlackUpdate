@@ -715,6 +715,14 @@
         "Apex Legends: Latest Update 12/10/2026"
       ],
       "url": "https://store.steampowered.com/news/app/1172470"
+    },
+    {
+      "date_detected": "2026-12-15T15:19:41.515478+00:00",
+      "article_date": "2026-12-14T19:24:05+00:00",
+      "titles": [
+        "Apex Legends: Latest Update 12/14/2026"
+      ],
+      "url": "https://store.steampowered.com/news/app/1172470"
     }
   ],
   "Arc Raiders": [
@@ -1003,6 +1011,14 @@
       "article_date": "2026-12-08T10:01:52+00:00",
       "titles": [
         "Live Update 2.9.0"
+      ],
+      "url": "https://store.steampowered.com/news/app/1808500"
+    },
+    {
+      "date_detected": "2026-12-15T15:19:44.150090+00:00",
+      "article_date": "2026-12-15T10:03:28+00:00",
+      "titles": [
+        "Store Update 2.10.0"
       ],
       "url": "https://store.steampowered.com/news/app/1808500"
     }
@@ -5135,6 +5151,14 @@
         "Update 2.61.0.69 and a Server Update"
       ],
       "url": "https://store.steampowered.com/news/app/236390"
+    },
+    {
+      "date_detected": "2026-12-15T15:19:55.416677+00:00",
+      "article_date": "2026-12-14T15:01:18+00:00",
+      "titles": [
+        "Aircraft & Helicopter Camera & Interface Improvements in the Spectre 35 Update!"
+      ],
+      "url": "https://store.steampowered.com/news/app/236390"
     }
   ],
   "Hearthstone": [
@@ -5407,6 +5431,14 @@
       "article_date": "2026-12-08T18:34:32+00:00",
       "titles": [
         "Update on Build 41 and ‘back-up’ betas"
+      ],
+      "url": "https://store.steampowered.com/news/app/108600"
+    },
+    {
+      "date_detected": "2026-12-15T15:19:56.382569+00:00",
+      "article_date": "2026-12-14T14:41:53+00:00",
+      "titles": [
+        "Build 42.23 Released"
       ],
       "url": "https://store.steampowered.com/news/app/108600"
     }
@@ -5785,6 +5817,14 @@
       "article_date": "2026-12-11T14:20:03+00:00",
       "titles": [
         "[Notice] Important Update on Strengthened RMT Enforcement Measures"
+      ],
+      "url": "https://store.steampowered.com/news/app/3393110"
+    },
+    {
+      "date_detected": "2026-12-15T15:19:57.137743+00:00",
+      "article_date": "2026-12-15T11:30:45+00:00",
+      "titles": [
+        "[Notice] Maintenance | Dec 15 (PST) / Dec 16 (CET)"
       ],
       "url": "https://store.steampowered.com/news/app/3393110"
     }
