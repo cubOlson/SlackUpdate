@@ -723,6 +723,14 @@
         "Apex Legends: Latest Update 12/14/2026"
       ],
       "url": "https://store.steampowered.com/news/app/1172470"
+    },
+    {
+      "date_detected": "2026-12-16T09:27:48.844190+00:00",
+      "article_date": "2026-12-16T04:42:46+00:00",
+      "titles": [
+        "Apex Legends: Latest Update 12/15/2026"
+      ],
+      "url": "https://store.steampowered.com/news/app/1172470"
     }
   ],
   "Arc Raiders": [
@@ -2123,6 +2131,14 @@
         "Echoes of Thunder - November Update"
       ],
       "url": "https://store.steampowered.com/news/app/1599340"
+    },
+    {
+      "date_detected": "2026-12-16T09:27:54.428055+00:00",
+      "article_date": "2026-12-15T17:07:50+00:00",
+      "titles": [
+        "Crit the Halls - December Update"
+      ],
+      "url": "https://store.steampowered.com/news/app/1599340"
     }
   ],
   "Overwatch 2": [
@@ -2358,6 +2374,14 @@
       "article_date": "2026-12-10T10:08:56+00:00",
       "titles": [
         "Minecraft 26.4.1 Release Candidate 1"
+      ],
+      "url": "https://www.minecraft.net/en-us/articles"
+    },
+    {
+      "date_detected": "2026-12-16T09:27:48.726173+00:00",
+      "article_date": "2026-12-15T14:17:22+00:00",
+      "titles": [
+        "Minecraft 26.4.1 Release Candidate 3"
       ],
       "url": "https://www.minecraft.net/en-us/articles"
     }
@@ -3822,6 +3846,14 @@
         "Rocket League S24 Patch Notes v2.76"
       ],
       "url": "https://store.steampowered.com/news/app/252950"
+    },
+    {
+      "date_detected": "2026-12-16T09:27:56.517461+00:00",
+      "article_date": "2026-12-15T16:56:36+00:00",
+      "titles": [
+        "Rocket League S25 Patch Notes v2.80"
+      ],
+      "url": "https://store.steampowered.com/news/app/252950"
     }
   ],
   "Rust": [
@@ -4365,6 +4397,16 @@
         "Teamfight Tactics patch 18.7 It’s our final patch of Enchanted Wilds before TFT goes on its Prismatic Tour! We’ve got an especially wild patch this time around bringing meme comps to reality, and returning past powerful comps to their peak-fantasy form."
       ],
       "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/tags/patch-notes/"
+    },
+    {
+      "date_detected": "2026-12-16T09:27:57.746717+00:00",
+      "article_date": "2026-12-15T19:00:00+00:00",
+      "titles": [
+        "Teamfight Tactics patch 19.2",
+        "Teamfight Tactics patch 19.2 It’s our first main balance patch of the set and we’re looking to ensure the meta allows for as many bands, artists, and sounds to dance, bop, and top four to!",
+        "Teamfight Tactics patch 19.1 It’s time to start the tour, the Prismatic Tour."
+      ],
+      "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/tags/patch-notes/"
     }
   ],
   "Genshin Impact": [
@@ -4445,6 +4487,14 @@
       "article_date": "2026-12-14T03:10:06+00:00",
       "titles": [
         "Version 7.3 Update Maintenance Preview"
+      ],
+      "url": "https://genshin.hoyoverse.com/en/news/"
+    },
+    {
+      "date_detected": "2026-12-16T09:27:53.853049+00:00",
+      "article_date": "2026-12-16T09:05:03+00:00",
+      "titles": [
+        "V7.3 Known Issues & Update"
       ],
       "url": "https://genshin.hoyoverse.com/en/news/"
     }
@@ -4705,6 +4755,14 @@
       "article_date": "2026-12-04T09:06:19+00:00",
       "titles": [
         "UPDATE4.4.0"
+      ],
+      "url": "https://store.steampowered.com/news/app/4704690"
+    },
+    {
+      "date_detected": "2026-12-16T09:27:58.718107+00:00",
+      "article_date": "2026-12-16T07:12:22+00:00",
+      "titles": [
+        "Update 4.5.0 - New Mod System"
       ],
       "url": "https://store.steampowered.com/news/app/4704690"
     }
@@ -5157,6 +5215,14 @@
       "article_date": "2026-12-14T15:01:18+00:00",
       "titles": [
         "Aircraft & Helicopter Camera & Interface Improvements in the Spectre 35 Update!"
+      ],
+      "url": "https://store.steampowered.com/news/app/236390"
+    },
+    {
+      "date_detected": "2026-12-16T09:27:59.268545+00:00",
+      "article_date": "2026-12-16T09:22:40+00:00",
+      "titles": [
+        "Meet the “Spectre 35” Major Update!"
       ],
       "url": "https://store.steampowered.com/news/app/236390"
     }
@@ -5825,6 +5891,14 @@
       "article_date": "2026-12-15T11:30:45+00:00",
       "titles": [
         "[Notice] Maintenance | Dec 15 (PST) / Dec 16 (CET)"
+      ],
+      "url": "https://store.steampowered.com/news/app/3393110"
+    },
+    {
+      "date_detected": "2026-12-16T09:28:00.600608+00:00",
+      "article_date": "2026-12-16T08:13:47+00:00",
+      "titles": [
+        "[Notice] Patch Notes | December 16"
       ],
       "url": "https://store.steampowered.com/news/app/3393110"
     }
