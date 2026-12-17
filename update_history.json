@@ -1279,6 +1279,14 @@
         "Dune: Awakening - Hotfix 1.6.0.2 Patch Notes"
       ],
       "url": "https://store.steampowered.com/news/app/1172710"
+    },
+    {
+      "date_detected": "2026-12-17T01:44:08.735494+00:00",
+      "article_date": "2026-12-16T13:22:18+00:00",
+      "titles": [
+        "Dune: Awakening - 1.6.05.0 Patch Notes"
+      ],
+      "url": "https://store.steampowered.com/news/app/1172710"
     }
   ],
   "Final Fantasy XIV": [
@@ -2049,6 +2057,14 @@
         "The PGL Singapore Major Grand Finals"
       ],
       "url": "https://store.steampowered.com/news/app/730"
+    },
+    {
+      "date_detected": "2026-12-17T01:44:04.456071+00:00",
+      "article_date": "2026-12-16T23:09:53+00:00",
+      "titles": [
+        "Counter-Strike 2 Update"
+      ],
+      "url": "https://store.steampowered.com/news/app/730"
     }
   ],
   "Lost Ark": [
@@ -2382,6 +2398,14 @@
       "article_date": "2026-12-15T14:17:22+00:00",
       "titles": [
         "Minecraft 26.4.1 Release Candidate 3"
+      ],
+      "url": "https://www.minecraft.net/en-us/articles"
+    },
+    {
+      "date_detected": "2026-12-17T01:44:02.139542+00:00",
+      "article_date": "2026-12-16T13:12:00+00:00",
+      "titles": [
+        "Minecraft 26.4.1 Release Candidate 4"
       ],
       "url": "https://www.minecraft.net/en-us/articles"
     }
