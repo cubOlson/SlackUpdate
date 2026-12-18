@@ -1643,6 +1643,14 @@
         "Season 11.5: Dracula Joins the Roster // Dev Vision Vol. 24 | Marvel Rivals"
       ],
       "url": "https://store.steampowered.com/news/app/2767030"
+    },
+    {
+      "date_detected": "2026-12-18T00:20:26.991840+00:00",
+      "article_date": "2026-12-17T07:53:34+00:00",
+      "titles": [
+        "Marvel Rivals Version 20261217 Patch Notes"
+      ],
+      "url": "https://store.steampowered.com/news/app/2767030"
     }
   ],
   "Battlefield 6": [
@@ -2408,6 +2416,14 @@
         "Minecraft 26.4.1 Release Candidate 4"
       ],
       "url": "https://www.minecraft.net/en-us/articles"
+    },
+    {
+      "date_detected": "2026-12-18T00:20:14.815397+00:00",
+      "article_date": "2026-12-17T14:36:40+00:00",
+      "titles": [
+        "Minecraft: Java Edition 26.4.1"
+      ],
+      "url": "https://www.minecraft.net/en-us/articles"
     }
   ],
   "Fortnite": [
@@ -3076,6 +3092,14 @@
         "Live Balance Update | December 10, 2026"
       ],
       "url": "https://store.steampowered.com/news/app/381210"
+    },
+    {
+      "date_detected": "2026-12-18T00:20:20.408211+00:00",
+      "article_date": "2026-12-17T15:02:46+00:00",
+      "titles": [
+        "Live Balance Update | December 17, 2026"
+      ],
+      "url": "https://store.steampowered.com/news/app/381210"
     }
   ],
   "Destiny 2": [
@@ -3158,6 +3182,14 @@
       "article_date": "2026-11-30T19:05:56+00:00",
       "titles": [
         "Diablo Immortal v5.1.5"
+      ],
+      "url": "https://news.blizzard.com/en-us/diablo-immortal"
+    },
+    {
+      "date_detected": "2026-12-18T00:20:22.366613+00:00",
+      "article_date": "2026-12-17T08:07:12+00:00",
+      "titles": [
+        "Diablo Immortal v5.2.1"
       ],
       "url": "https://news.blizzard.com/en-us/diablo-immortal"
     }
@@ -5249,6 +5281,14 @@
         "Meet the “Spectre 35” Major Update!"
       ],
       "url": "https://store.steampowered.com/news/app/236390"
+    },
+    {
+      "date_detected": "2026-12-18T00:20:37.057639+00:00",
+      "article_date": "2026-12-17T14:02:28+00:00",
+      "titles": [
+        "Update 2.63.0.15"
+      ],
+      "url": "https://store.steampowered.com/news/app/236390"
     }
   ],
   "Hearthstone": [
@@ -5413,6 +5453,14 @@
       "article_date": "2026-12-10T13:00:47+00:00",
       "titles": [
         "Cozy Winter Is Coming & Mid-Season Balance Adjustments"
+      ],
+      "url": "https://store.steampowered.com/news/app/2507950"
+    },
+    {
+      "date_detected": "2026-12-18T00:20:37.779212+00:00",
+      "article_date": "2026-12-17T08:01:00+00:00",
+      "titles": [
+        "Delta Force | Season Aurora Streamer Rumble"
       ],
       "url": "https://store.steampowered.com/news/app/2507950"
     }
@@ -5603,6 +5651,14 @@
       "article_date": "2026-12-12T02:56:11+00:00",
       "titles": [
         "Patch Notes-v1.2.4168523"
+      ],
+      "url": "https://store.steampowered.com/news/app/4126040"
+    },
+    {
+      "date_detected": "2026-12-18T00:20:38.845639+00:00",
+      "article_date": "2026-12-17T09:50:50+00:00",
+      "titles": [
+        "Patch Notes-v1.2.4192295"
       ],
       "url": "https://store.steampowered.com/news/app/4126040"
     }
@@ -5923,6 +5979,14 @@
       "article_date": "2026-12-16T08:13:47+00:00",
       "titles": [
         "[Notice] Patch Notes | December 16"
+      ],
+      "url": "https://store.steampowered.com/news/app/3393110"
+    },
+    {
+      "date_detected": "2026-12-18T00:20:40.035645+00:00",
+      "article_date": "2026-12-17T02:15:57+00:00",
+      "titles": [
+        "[Notice] Temporary Maintenance | Dec 16 (PST) / Dec 17 (CET)"
       ],
       "url": "https://store.steampowered.com/news/app/3393110"
     }
