@@ -1949,6 +1949,14 @@
         "Battlefield 6 | REDSEC Season 5 Frozen Aces Live Now"
       ],
       "url": "https://store.steampowered.com/news/app/2807960"
+    },
+    {
+      "date_detected": "2026-12-19T00:12:33.328096+00:00",
+      "article_date": "2026-12-18T16:00:00+00:00",
+      "titles": [
+        "Battlefield 6 - Community Update - Happy Holidays and Happy 2027!"
+      ],
+      "url": "https://store.steampowered.com/news/app/2807960"
     }
   ],
   "Path of Exile": [
@@ -2520,6 +2528,14 @@
       "article_date": null,
       "titles": [
         "Fortnite v44.00 (build CL-61084164)"
+      ],
+      "url": "https://www.fortnite.com/news"
+    },
+    {
+      "date_detected": "2026-12-19T00:12:29.199631+00:00",
+      "article_date": null,
+      "titles": [
+        "Fortnite v44.10 (build CL-61568780)"
       ],
       "url": "https://www.fortnite.com/news"
     }
@@ -4178,6 +4194,14 @@
         "Holiday Ops 2027: EU and NA Server Update"
       ],
       "url": "https://store.steampowered.com/news/app/1407200"
+    },
+    {
+      "date_detected": "2026-12-19T00:12:46.649215+00:00",
+      "article_date": "2026-12-14T14:46:39+00:00",
+      "titles": [
+        "Battle Pass: Christmas Conspiracy"
+      ],
+      "url": "https://store.steampowered.com/news/app/1407200"
     }
   ],
   "World of Warcraft": [
@@ -5289,6 +5313,14 @@
         "Update 2.63.0.15"
       ],
       "url": "https://store.steampowered.com/news/app/236390"
+    },
+    {
+      "date_detected": "2026-12-19T00:12:49.119843+00:00",
+      "article_date": "2026-12-18T12:32:20+00:00",
+      "titles": [
+        "Update 2.63.0.21"
+      ],
+      "url": "https://store.steampowered.com/news/app/236390"
     }
   ],
   "Hearthstone": [
@@ -5511,6 +5543,14 @@
       "article_date": "2026-12-08T18:00:20+00:00",
       "titles": [
         "Mortal Shell 2 - Hotfix 3. Dec 8, 2026"
+      ],
+      "url": "https://store.steampowered.com/news/app/2584270"
+    },
+    {
+      "date_detected": "2026-12-19T00:12:49.879345+00:00",
+      "article_date": "2026-12-18T18:05:27+00:00",
+      "titles": [
+        "Mortal Shell 2 v1.19 Update"
       ],
       "url": "https://store.steampowered.com/news/app/2584270"
     }
@@ -5987,6 +6027,14 @@
       "article_date": "2026-12-17T02:15:57+00:00",
       "titles": [
         "[Notice] Temporary Maintenance | Dec 16 (PST) / Dec 17 (CET)"
+      ],
+      "url": "https://store.steampowered.com/news/app/3393110"
+    },
+    {
+      "date_detected": "2026-12-19T00:12:53.960318+00:00",
+      "article_date": "2026-12-18T20:00:13+00:00",
+      "titles": [
+        "[Notice] December 23 (Wed) Update Preview"
       ],
       "url": "https://store.steampowered.com/news/app/3393110"
     }
