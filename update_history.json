@@ -1287,6 +1287,14 @@
         "Dune: Awakening - 1.6.05.0 Patch Notes"
       ],
       "url": "https://store.steampowered.com/news/app/1172710"
+    },
+    {
+      "date_detected": "2026-12-22T02:35:50.088889+00:00",
+      "article_date": "2026-12-21T09:05:32+00:00",
+      "titles": [
+        "Dune: Awakening - 1.6.05.1 Hotfix"
+      ],
+      "url": "https://store.steampowered.com/news/app/1172710"
     }
   ],
   "Final Fantasy XIV": [
@@ -3768,6 +3776,14 @@
         "Global Popularity Poll 2026 Results & New Update"
       ],
       "url": "https://store.steampowered.com/news/app/1623730"
+    },
+    {
+      "date_detected": "2026-12-22T02:35:54.784802+00:00",
+      "article_date": "2026-12-21T06:05:45+00:00",
+      "titles": [
+        "v1.1.1: Bug fixes"
+      ],
+      "url": "https://store.steampowered.com/news/app/1623730"
     }
   ],
   "Rainbow Six Extraction": [
@@ -4575,6 +4591,14 @@
       "article_date": "2026-12-16T09:05:03+00:00",
       "titles": [
         "V7.3 Known Issues & Update"
+      ],
+      "url": "https://genshin.hoyoverse.com/en/news/"
+    },
+    {
+      "date_detected": "2026-12-22T02:35:52.089746+00:00",
+      "article_date": "2026-12-21T10:00:05+00:00",
+      "titles": [
+        "\"The World She Loves\" Version 7.3 Miliastra Wonderland Stage Creation Guide Submission Event"
       ],
       "url": "https://genshin.hoyoverse.com/en/news/"
     }
