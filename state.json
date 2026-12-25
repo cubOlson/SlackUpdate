@@ -3,7 +3,7 @@
     "fingerprint": "490f1e97fbcec900383847a8f2eafc5c9c7562250bf81155a430764fdb825497",
     "latest_title": "VALORANT Patch Notes 13.11",
     "latest_date": "2026-12-01T14:00:00.000Z",
-    "last_checked_utc": "2026-12-24T01:15:22.099735+00:00",
+    "last_checked_utc": "2026-12-25T01:10:26.928567+00:00",
     "last_source": "https://playvalorant.com/en-us/news/tags/patch-notes/",
     "mode": "scrape",
     "error_streak": 0
@@ -12,7 +12,7 @@
     "fingerprint": "ededb31490b467b23984e9f06e51c6dcde597bd199797db2f47917d91f70571e",
     "latest_title": "Minecraft: Java Edition 26.4.1",
     "latest_date": "2026-12-17T14:36:40.000Z",
-    "last_checked_utc": "2026-12-24T01:15:22.123494+00:00",
+    "last_checked_utc": "2026-12-25T01:10:26.947423+00:00",
     "last_source": "https://launchercontent.mojang.com/v2/javaPatchNotes.json",
     "mode": "minecraft",
     "error_streak": 0
@@ -21,7 +21,7 @@
     "fingerprint": "57df4a49a8bc6573027efa872fb992cd45600164fd76efcba70c3ff93ef7ebf5",
     "latest_title": "Anti-Cheat Enforcement Update - 12/16/2026",
     "latest_date": "Wed, 16 Dec 2026 18:08:31 +0000",
-    "last_checked_utc": "2026-12-24T01:15:22.411955+00:00",
+    "last_checked_utc": "2026-12-25T01:10:27.138087+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/1172470/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -30,7 +30,7 @@
     "fingerprint": "dd4a2ddee1c711fe61e77c485df8a845f68e3174b8d4d7dc47f2e86d67aecd22",
     "latest_title": "Fortnite v44.10 (build CL-61568780)",
     "latest_date": null,
-    "last_checked_utc": "2026-12-24T01:15:22.691225+00:00",
+    "last_checked_utc": "2026-12-25T01:10:27.726714+00:00",
     "last_source": "https://fortnite-api.com/v2/aes",
     "mode": "build",
     "error_streak": 0
@@ -39,7 +39,7 @@
     "fingerprint": "8d4dc54854054522f1eac1b635eab76b071354d4d8b734000ac7c869f83c697f",
     "latest_title": "League of Legends Patch 26.24 Notes",
     "latest_date": "2026-12-08T19:00:00.000Z",
-    "last_checked_utc": "2026-12-24T01:15:23.444605+00:00",
+    "last_checked_utc": "2026-12-25T01:10:28.139069+00:00",
     "last_source": "https://www.leagueoflegends.com/en-us/news/tags/patch-notes/",
     "mode": "scrape",
     "error_streak": 0
@@ -48,7 +48,7 @@
     "fingerprint": "77c46a704ea124a0561ec9f7c124fe71ef6dc8a7551e9933602da2f25dd02c37",
     "latest_title": "COD: Warzone",
     "latest_date": "December 14, 2026",
-    "last_checked_utc": "2026-12-24T01:15:23.838898+00:00",
+    "last_checked_utc": "2026-12-25T01:10:28.438127+00:00",
     "last_source": "https://www.callofduty.com/patchnotes",
     "mode": "scrape",
     "error_streak": 0
@@ -57,7 +57,7 @@
     "fingerprint": "19722052c6f1772d914d1cd81ea26f6e6c69ee08d87cdd68ff14a68f329c37ee",
     "latest_title": "Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti",
     "latest_date": "Fri, 04 Dec 2026 10:40:48 +0000",
-    "last_checked_utc": "2026-12-24T01:15:24.099366+00:00",
+    "last_checked_utc": "2026-12-25T01:10:28.672239+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/271590/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -66,7 +66,7 @@
     "fingerprint": "0e9596c427b9322bde905c84b83007d05d041c3b6598ddf493bf512e6bda7163",
     "latest_title": "Patch 2.51 hits Cyberpunk 2077!",
     "latest_date": "Tue, 08 Dec 2026 11:11:12 +0000",
-    "last_checked_utc": "2026-12-24T01:15:24.360150+00:00",
+    "last_checked_utc": "2026-12-25T01:10:28.767313+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/1091500/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -75,7 +75,7 @@
     "fingerprint": "5b3a4584f96f2a1da7dd0b090f62045fc5df51b98f5d072d609f3fd9a898acb4",
     "latest_title": "Diablo IV | Season of Tyrael's Gambit | Season 16 Now Live!",
     "latest_date": "Tue, 01 Dec 2026 18:31:40 +0000",
-    "last_checked_utc": "2026-12-24T01:15:24.584035+00:00",
+    "last_checked_utc": "2026-12-25T01:10:28.921704+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/2344520/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -84,7 +84,7 @@
     "fingerprint": "bb2e55cbc130b9c03a58fad3ca7aaa961e5ca2611cf1ff5fa5b4c722422c2605",
     "latest_title": "Counter-Strike 2 Update",
     "latest_date": "Wed, 16 Dec 2026 23:09:53 +0000",
-    "last_checked_utc": "2026-12-24T01:15:24.772608+00:00",
+    "last_checked_utc": "2026-12-25T01:10:29.021462+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/730/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -93,7 +93,7 @@
     "fingerprint": "dc5d49a011331d61af00df6a1517e0702c4b16e666dd0b0eb13ba70445230ba5",
     "latest_title": "Bean In Review - 2026 Recap",
     "latest_date": "Fri, 11 Dec 2026 21:00:24 +0000",
-    "last_checked_utc": "2026-12-24T01:15:25.163351+00:00",
+    "last_checked_utc": "2026-12-25T01:10:29.219752+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/945360/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -102,7 +102,7 @@
     "fingerprint": "cd73e97f029f1346bb33e8b8030fd49093c324e8e9f7c9213298c193c83f6f34",
     "latest_title": "Store Update 2.11.0",
     "latest_date": "Tue, 22 Dec 2026 10:01:32 +0000",
-    "last_checked_utc": "2026-12-24T01:15:25.711984+00:00",
+    "last_checked_utc": "2026-12-25T01:10:29.620043+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/1808500/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -111,7 +111,7 @@
     "fingerprint": "32398d09353679ca5712e20c0cc68fda88f97b4b485664fac5ec8267f77f169b",
     "latest_title": "Assetto Corsa EVO is OUT NOW in Steam Early Access!",
     "latest_date": "Thu, 16 Jan 2025 16:51:34 +0000",
-    "last_checked_utc": "2026-12-24T01:15:25.940633+00:00",
+    "last_checked_utc": "2026-12-25T01:10:29.730518+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/244210/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -120,7 +120,7 @@
     "fingerprint": "595219b7fe133cca4464b551d5c2b57d54df0b924180d620b2ce47a3489ddf61",
     "latest_title": "Battlefield 6 - Community Update - Happy Holidays and Happy 2027!",
     "latest_date": "Fri, 18 Dec 2026 16:00:00 +0000",
-    "last_checked_utc": "2026-12-24T01:15:26.232003+00:00",
+    "last_checked_utc": "2026-12-25T01:10:29.867919+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/2807960/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -129,7 +129,7 @@
     "fingerprint": "77c46a704ea124a0561ec9f7c124fe71ef6dc8a7551e9933602da2f25dd02c37",
     "latest_title": "COD: Warzone",
     "latest_date": "December 14, 2026",
-    "last_checked_utc": "2026-12-24T01:15:26.535687+00:00",
+    "last_checked_utc": "2026-12-25T01:10:30.088688+00:00",
     "last_source": "https://www.callofduty.com/patchnotes",
     "mode": "scrape",
     "error_streak": 0
@@ -138,7 +138,7 @@
     "fingerprint": "56a161c3c97da12d133d93e61e7533a8892e69a94a4d028f11820fac9a86e454",
     "latest_title": "THIS MONTH ON KAIROS",
     "latest_date": "Fri, 18 Dec 2026 21:06:07 +0000",
-    "last_checked_utc": "2026-12-24T01:15:26.803210+00:00",
+    "last_checked_utc": "2026-12-25T01:10:30.298950+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/1285190/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -147,7 +147,7 @@
     "fingerprint": "abc365480f35bc989615f5b5251e885fce4825b5f529afff7b7e7614fb90f5ca",
     "latest_title": "Chivalry 2 Hotfix 2.11.4",
     "latest_date": "Tue, 09 Dec 2025 15:27:40 +0000",
-    "last_checked_utc": "2026-12-24T01:15:27.014850+00:00",
+    "last_checked_utc": "2026-12-25T01:10:30.432667+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/1824220/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -156,7 +156,7 @@
     "fingerprint": "c3aaad6f9289a3997a751c7c0da2f706f3ba0f4c65a0972e25bc53a769199c20",
     "latest_title": "Live Balance Update | December 17, 2026",
     "latest_date": "Thu, 17 Dec 2026 15:02:46 +0000",
-    "last_checked_utc": "2026-12-24T01:15:27.390199+00:00",
+    "last_checked_utc": "2026-12-25T01:10:30.553491+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/381210/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -165,7 +165,7 @@
     "fingerprint": "7b4cace50a081bd0e0c082e4b9016df63b8b7af431e94cb5c018bbe3484cc966",
     "latest_title": "Bungie Community Update – October 2026",
     "latest_date": "Thu, 29 Oct 2026 16:00:32 +0000",
-    "last_checked_utc": "2026-12-24T01:15:27.618860+00:00",
+    "last_checked_utc": "2026-12-25T01:10:30.753869+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/1085660/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -174,7 +174,7 @@
     "fingerprint": "9e50d5440191cbb89c298e159fe4b4d11e4173c2f66bcffe656c5cd90bc6152b",
     "latest_title": "DOOM: The Dark Ages | Official Launch Trailer",
     "latest_date": "Fri, 09 May 2025 15:01:33 +0000",
-    "last_checked_utc": "2026-12-24T01:15:28.026231+00:00",
+    "last_checked_utc": "2026-12-25T01:10:31.159038+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/379720/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -183,7 +183,7 @@
     "fingerprint": "08b2fc9b68426d45fa445eb1fc429a6d121fd397d8500c160fcdfdc1ae872a98",
     "latest_title": "Slaughter Mode Update 5 Hotfix 1, 1.1, & 1.2",
     "latest_date": "Thu, 19 Nov 2026 18:31:02 +0000",
-    "last_checked_utc": "2026-12-24T01:15:28.270401+00:00",
+    "last_checked_utc": "2026-12-25T01:10:31.365043+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/3017860/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -192,7 +192,7 @@
     "fingerprint": "3545127c9874dcc09edbf809f321d5eaa9d909f0344fe3bbe8eccee37f2f89b4",
     "latest_title": "NEW HERO: BEX & BOGG",
     "latest_date": "Wed, 09 Dec 2026 22:08:52 +0000",
-    "last_checked_utc": "2026-12-24T01:15:28.609826+00:00",
+    "last_checked_utc": "2026-12-25T01:10:31.571986+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/570/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -201,7 +201,7 @@
     "fingerprint": "a433b6c87dcccba6d81741e9393c44d19c87f36daed5f55a8e649cf56ab6efe5",
     "latest_title": "Dune: Awakening - 1.6.05.1 Hotfix",
     "latest_date": "Mon, 21 Dec 2026 09:05:32 +0000",
-    "last_checked_utc": "2026-12-24T01:15:28.851481+00:00",
+    "last_checked_utc": "2026-12-25T01:10:31.717686+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/1172710/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -210,7 +210,7 @@
     "fingerprint": "25e2e83eba139d6a257f4e75b5c46e3635214fa524297dc1f8c3616165bcbc6d",
     "latest_title": "ELDEN RING - Tarnished Pack DLC is available now",
     "latest_date": "Fri, 28 Aug 2026 15:39:42 +0000",
-    "last_checked_utc": "2026-12-24T01:15:29.193604+00:00",
+    "last_checked_utc": "2026-12-25T01:10:31.833185+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/1245620/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -219,16 +219,16 @@
     "fingerprint": "18da84f65a9090225224b2d29d0bb663a658e3ae94ce656d4a9ef47a6385b905",
     "latest_title": "Patch 7.58 Notes",
     "latest_date": "Tue, 10 Nov 2026 10:41:08 +0000",
-    "last_checked_utc": "2026-12-24T01:15:29.448185+00:00",
+    "last_checked_utc": "2026-12-25T01:10:31.994431+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/39210/?format=rss",
     "mode": "rss",
     "error_streak": 0
   },
   "Forza Horizon 5": {
-    "fingerprint": "a9761453230d966ef4fa33f141bad206f51d843f3b4f77a6a8363f1c459a8728",
-    "latest_title": "The Holiday Season Starts with a Bentley Flying Spur",
-    "latest_date": "Thu, 03 Dec 2026 15:30:58 +0000",
-    "last_checked_utc": "2026-12-24T01:15:29.910483+00:00",
+    "fingerprint": "53e0eb625c966df013a3bd1e041ddfe2fd60253b12d1328e1bf713848a505075",
+    "latest_title": "Flex Some American Muscle this Holiday Season!",
+    "latest_date": "Thu, 24 Dec 2026 15:30:38 +0000",
+    "last_checked_utc": "2026-12-25T01:10:32.135122+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/1551360/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -237,7 +237,7 @@
     "fingerprint": "24ad0b4701c9fd5c37b094e9c61459190c5fd1be513eafb7408dfbc8d7cb5756",
     "latest_title": "\"The World She Loves\" Version 7.3 Miliastra Wonderland Stage Creation Guide Submission Event",
     "latest_date": "2026-12-21T10:00:05+00:00",
-    "last_checked_utc": "2026-12-24T01:15:30.902367+00:00",
+    "last_checked_utc": "2026-12-25T01:10:33.206660+00:00",
     "last_source": "https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids=2&page_size=15&type=1",
     "mode": "genshin",
     "error_streak": 0
@@ -246,7 +246,7 @@
     "fingerprint": "6c1670fa3ea625c5e6df6f2d704dbaa4a2707e842fec4b61a2d53d437d8ff2a5",
     "latest_title": "Hearthstone v37.2.258741",
     "latest_date": "2026-12-02T01:25:16Z",
-    "last_checked_utc": "2026-12-24T01:15:31.018254+00:00",
+    "last_checked_utc": "2026-12-25T01:10:33.397650+00:00",
     "last_source": "https://itunes.apple.com/lookup?id=625257520&country=us",
     "mode": "appstore",
     "error_streak": 0
@@ -255,7 +255,7 @@
     "fingerprint": "8a2135755b2bf0035e7ab58085208aa08806202301fc0a51480aa83a60bb16e0",
     "latest_title": "Season’s Greetings for 2026 and Beyond!",
     "latest_date": "Tue, 22 Dec 2026 17:56:17 +0000",
-    "last_checked_utc": "2026-12-24T01:15:31.356605+00:00",
+    "last_checked_utc": "2026-12-25T01:10:33.550636+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/553850/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -264,7 +264,7 @@
     "fingerprint": "f87f6b9978b37b48b083092a53097b80946c7e5c58f9f38f2ab600aa79a0e132",
     "latest_title": "Hogwarts Legacy PC Patch – December 1st, 2026",
     "latest_date": "Tue, 01 Dec 2026 16:07:49 +0000",
-    "last_checked_utc": "2026-12-24T01:15:31.640663+00:00",
+    "last_checked_utc": "2026-12-25T01:10:33.693439+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/990080/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -273,7 +273,7 @@
     "fingerprint": "f70dd7b751a99e4904ef14cc1b08e30c4f34bf4c732f5ced3cc2e044047e8f6a",
     "latest_title": "Game Updates",
     "latest_date": "2026-12-10T10:01:00.942Z",
-    "last_checked_utc": "2026-12-24T01:15:31.846105+00:00",
+    "last_checked_utc": "2026-12-25T01:10:33.868351+00:00",
     "last_source": "https://hytale.com/news",
     "mode": "scrape",
     "error_streak": 0
@@ -282,16 +282,16 @@
     "fingerprint": "a257d9d44821ad7ffbe896ca2fbc57b0aa29aeb17f1446e3d64afe4eaf63e91a",
     "latest_title": "Crit the Halls - December Update",
     "latest_date": "Tue, 15 Dec 2026 17:07:50 +0000",
-    "last_checked_utc": "2026-12-24T01:15:32.126227+00:00",
+    "last_checked_utc": "2026-12-25T01:10:33.973500+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/1599340/?format=rss",
     "mode": "rss",
     "error_streak": 0
   },
   "Marvel Rivals": {
-    "fingerprint": "8be48539fb29f1878b826f33ccea10b0d925e5be103c1217540c5f08e0f13bfd",
-    "latest_title": "Marvel Rivals Version 20261217 Patch Notes",
-    "latest_date": "Thu, 17 Dec 2026 07:53:34 +0000",
-    "last_checked_utc": "2026-12-24T01:15:32.375667+00:00",
+    "fingerprint": "cfed577b3d1d786ee9938cfdc20daad588de700f6c5cf4a2e28db7186391eefc",
+    "latest_title": "Marvel Rivals Version 20261224 Patch Notes",
+    "latest_date": "Thu, 24 Dec 2026 08:41:42 +0000",
+    "last_checked_utc": "2026-12-25T01:10:34.115189+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/2767030/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -300,7 +300,7 @@
     "fingerprint": "d1e7cb3c4fbdf086939ddbe1dfebe856110a5a23c8840a8fee7d49bb84ec93ec",
     "latest_title": "Sim Update 7.2 Release Notes [1.9.24.0] - Available Now",
     "latest_date": "Thu, 05 Nov 2026 23:46:06 +0000",
-    "last_checked_utc": "2026-12-24T01:15:32.786678+00:00",
+    "last_checked_utc": "2026-12-25T01:10:34.300828+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/2537590/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -309,7 +309,7 @@
     "fingerprint": "5b9756092730f7f23335801e674af2526ef79e88ce25427217cf9d6aeef05322",
     "latest_title": "Update Summary (Ver.1.043.00.00)",
     "latest_date": "Thu, 03 Dec 2026 10:00:08 +0000",
-    "last_checked_utc": "2026-12-24T01:15:33.022190+00:00",
+    "last_checked_utc": "2026-12-25T01:10:34.491844+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/2246340/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -318,7 +318,7 @@
     "fingerprint": "17553fecf87a91141985eb63487130c296a449fd901d093961356b733a38b72e",
     "latest_title": "ELDEN RING NIGHTREIGN – PATCH NOTES VERSION 1.03.2",
     "latest_date": "Fri, 16 Jan 2026 09:24:02 +0000",
-    "last_checked_utc": "2026-12-24T01:15:33.340820+00:00",
+    "last_checked_utc": "2026-12-25T01:10:34.621232+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/2622380/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -327,7 +327,7 @@
     "fingerprint": "81e76e7e0b17d8c81d976ca89b7c8937d56a5da2e18ea7d2e49d027138deb4c7",
     "latest_title": "Introducing..No Man's Sky: FORSAKEN",
     "latest_date": "Wed, 28 Oct 2026 14:05:37 +0000",
-    "last_checked_utc": "2026-12-24T01:15:33.741281+00:00",
+    "last_checked_utc": "2026-12-25T01:10:34.842179+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/275850/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -336,7 +336,7 @@
     "fingerprint": "85c8c4e88ff6036f90f6b47d1653ed710bb26257d722ebae0ff598933e152086",
     "latest_title": "Shot in the Dark | Hudson Hero Trailer",
     "latest_date": "Tue, 08 Dec 2026 21:38:02 +0000",
-    "last_checked_utc": "2026-12-24T01:15:34.042026+00:00",
+    "last_checked_utc": "2026-12-25T01:10:34.960540+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/2357570/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -345,7 +345,7 @@
     "fingerprint": "c771f96fc7c9333ec4f707c3d3f04f6bfeb087cd356b6739d34a68f2f0108bf9",
     "latest_title": "v1.1.1: Bug fixes",
     "latest_date": "Mon, 21 Dec 2026 06:05:45 +0000",
-    "last_checked_utc": "2026-12-24T01:15:34.278283+00:00",
+    "last_checked_utc": "2026-12-25T01:10:35.170024+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/1623730/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -354,7 +354,7 @@
     "fingerprint": "f9c204ec2bc02afa925cf016bc3610838cdc5f0bb98555a3ecc03ceaea327538",
     "latest_title": "Path of Exile: Covens of Umbra is Now Available!",
     "latest_date": "Fri, 06 Nov 2026 23:00:24 +0000",
-    "last_checked_utc": "2026-12-24T01:15:34.576761+00:00",
+    "last_checked_utc": "2026-12-25T01:10:35.312717+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/238960/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -363,7 +363,7 @@
     "fingerprint": "595be5aa93d84ca420730a29a4d1fdaa7fc35455c5397177e6b02f973f8db3c8",
     "latest_title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (12/14~12/20)",
     "latest_date": "Wed, 23 Dec 2026 07:00:14 +0000",
-    "last_checked_utc": "2026-12-24T01:15:34.827604+00:00",
+    "last_checked_utc": "2026-12-25T01:10:35.486883+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/578080/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -372,7 +372,7 @@
     "fingerprint": "52f67bda4f07c7dac74ea72acb707ad51f6ebd69f0652abf8b07d418801bce28",
     "latest_title": "Rainbow Six Extraction: Coming to Steam – Wishlist Now!",
     "latest_date": "Fri, 26 May 2023 00:08:48 +0000",
-    "last_checked_utc": "2026-12-24T01:15:35.113810+00:00",
+    "last_checked_utc": "2026-12-25T01:10:35.767461+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/2379390/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -381,7 +381,7 @@
     "fingerprint": "1b5e27f44ac3fa92233b4310070e7f7c87c5cb5ae344fc4ff1aa7ba4a5ad6478",
     "latest_title": "Save up to 90% this holiday season!",
     "latest_date": "Thu, 17 Dec 2026 18:00:48 +0000",
-    "last_checked_utc": "2026-12-24T01:15:35.534977+00:00",
+    "last_checked_utc": "2026-12-25T01:10:35.889529+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/359550/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -390,7 +390,7 @@
     "fingerprint": "b06af97676f4fa47543274e762bf90b87b884e54d8b1fe9d33fbde9ea69c901c",
     "latest_title": "Rocket League S25 Patch Notes v2.80",
     "latest_date": "Tue, 15 Dec 2026 16:56:36 +0000",
-    "last_checked_utc": "2026-12-24T01:15:35.815861+00:00",
+    "last_checked_utc": "2026-12-25T01:10:36.024330+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/252950/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -399,7 +399,7 @@
     "fingerprint": "087576bd2db31d8db3659aa575b882d03d9074b94a7166d88d41b19b419619be",
     "latest_title": "UPGRADE HARD, RAID HARDER",
     "latest_date": "Thu, 07 May 2026 17:45:48 +0000",
-    "last_checked_utc": "2026-12-24T01:15:36.180709+00:00",
+    "last_checked_utc": "2026-12-25T01:10:36.301575+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/252490/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -408,7 +408,7 @@
     "fingerprint": "466508802d32c3da06ab99044a0a2d854efe89808e14551a59073a4ff8c47e7f",
     "latest_title": "Patch Version 1.1.33502 Now Live",
     "latest_date": "Wed, 23 Dec 2026 03:56:55 +0000",
-    "last_checked_utc": "2026-12-24T01:15:36.389070+00:00",
+    "last_checked_utc": "2026-12-25T01:10:36.488951+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/1030300/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -417,7 +417,7 @@
     "fingerprint": "87156db85ef4fe78fe5dc44c565f8041dc5c56e94f14b2a430af1b803ed24ddc",
     "latest_title": "Stardew Valley 1.6.15 Patch now available",
     "latest_date": "Fri, 20 Dec 2024 18:14:21 +0000",
-    "last_checked_utc": "2026-12-24T01:15:36.673854+00:00",
+    "last_checked_utc": "2026-12-25T01:10:36.641297+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/413150/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -426,7 +426,7 @@
     "fingerprint": "5850f3b2ec234796d6ef06e23a643f74c6d80c997d92150c21dd851a6f26a56f",
     "latest_title": "Starfield Update 1.16.244 – June 11, 2026",
     "latest_date": "Thu, 11 Jun 2026 15:15:06 +0000",
-    "last_checked_utc": "2026-12-24T01:15:36.945997+00:00",
+    "last_checked_utc": "2026-12-25T01:10:36.849938+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/1716740/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -435,7 +435,7 @@
     "fingerprint": "194c51a6da5e259edb9def9201a9df30472150014241255d0b0621b1f98d2df1",
     "latest_title": "Terraria 1.4.6:  Crossplay Phase One Launches Today!",
     "latest_date": "Tue, 24 Nov 2026 15:14:44 +0000",
-    "last_checked_utc": "2026-12-24T01:15:37.380046+00:00",
+    "last_checked_utc": "2026-12-25T01:10:37.129771+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/105600/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -444,7 +444,7 @@
     "fingerprint": "8719890aaec57442fd933ba0b88de22a81075e0ccc8fcfce9b4dfe84bf2b629d",
     "latest_title": "Teamfight Tactics patch 19.2",
     "latest_date": "2026-12-15T19:00:00.000Z",
-    "last_checked_utc": "2026-12-24T01:15:37.861684+00:00",
+    "last_checked_utc": "2026-12-25T01:10:37.506396+00:00",
     "last_source": "https://teamfighttactics.leagueoflegends.com/en-us/news/tags/patch-notes/",
     "mode": "scrape",
     "error_streak": 0
@@ -453,7 +453,7 @@
     "fingerprint": "b1f14ff9d7b3124cf38637985fbfdc72fa6b78d9353589c201b61155d44a07a4",
     "latest_title": "Battle Pass: Christmas Conspiracy",
     "latest_date": "Mon, 14 Dec 2026 14:46:39 +0000",
-    "last_checked_utc": "2026-12-24T01:15:38.241618+00:00",
+    "last_checked_utc": "2026-12-25T01:10:37.670690+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/1407200/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -462,7 +462,7 @@
     "fingerprint": "ed980a181c13733d38f0975ba65f9dd845d9ee45c16dfd8c81b42c82e87ac260",
     "latest_title": "Hotfixes: December 21, 2026",
     "latest_date": null,
-    "last_checked_utc": "2026-12-24T01:15:38.704173+00:00",
+    "last_checked_utc": "2026-12-25T01:10:38.254751+00:00",
     "last_source": "https://worldofwarcraft.blizzard.com/en-us/news",
     "mode": "scrape",
     "error_streak": 0
@@ -471,7 +471,7 @@
     "fingerprint": "ef1a8e8f03b596963e66e5ccdcd33c94290f13d5933d36fcf47714ebb85e6795",
     "latest_title": "It's Definitive Edition Time, Crewmates!",
     "latest_date": "Wed, 08 Apr 2026 18:55:41 +0000",
-    "last_checked_utc": "2026-12-24T01:15:25.456567+00:00",
+    "last_checked_utc": "2026-12-25T01:10:29.436374+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/3168600/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -480,16 +480,16 @@
     "fingerprint": "1cd27d88161e5261f6f07953e2564109a62f486b0f1732aa8cb9d0275b709e9f",
     "latest_title": "Diablo Immortal v5.2.1",
     "latest_date": "2026-12-17T08:07:12Z",
-    "last_checked_utc": "2026-12-24T01:15:27.758451+00:00",
+    "last_checked_utc": "2026-12-25T01:10:30.971961+00:00",
     "last_source": "https://itunes.apple.com/lookup?id=1492005122&country=us",
     "mode": "appstore",
     "error_streak": 0
   },
   "Forza Horizon 6": {
-    "fingerprint": "91e079f9261397d2e3949bcee07f0b95208cce479730a7ebee7d67971756225d",
-    "latest_title": "Forza Horizon 6 Anti-Cheat Update",
-    "latest_date": "Thu, 03 Dec 2026 20:41:45 +0000",
-    "last_checked_utc": "2026-12-24T01:15:39.030643+00:00",
+    "fingerprint": "f555627c2a97247ae52b6ae2adda1e049fd9264993b555aea82d8535633b111d",
+    "latest_title": "Your Final Guest for this Season: the Porsche Desert Flyer!",
+    "latest_date": "Thu, 24 Dec 2026 15:30:38 +0000",
+    "last_checked_utc": "2026-12-25T01:10:38.438334+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/2483190/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -498,7 +498,7 @@
     "fingerprint": "f7c8ad681ae6eb229399ec179fbbf51f4240ab95a41e952b4c39ccfeb28623fc",
     "latest_title": "For those who can no longer launch the application following the latest update",
     "latest_date": "Sun, 20 Dec 2026 02:44:49 +0000",
-    "last_checked_utc": "2026-12-24T01:15:39.232368+00:00",
+    "last_checked_utc": "2026-12-25T01:10:38.536542+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/4704690/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -507,7 +507,7 @@
     "fingerprint": "a8ced7f0d4352003635fbe3d2c52c01f116b0f985a9b4408b8499829ac7551ae",
     "latest_title": "Beta Patch Notes - v0.115.0",
     "latest_date": "Fri, 11 Dec 2026 00:58:19 +0000",
-    "last_checked_utc": "2026-12-24T01:15:39.547494+00:00",
+    "last_checked_utc": "2026-12-25T01:10:38.805438+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/2868840/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -516,16 +516,16 @@
     "fingerprint": "15d9a4d5d4dd3e5ae7c46c69dd680b3f621c42752eb9c4e3c0c930fabadb2a75",
     "latest_title": "Warframe: Tau - Free Update Available Now",
     "latest_date": "Wed, 09 Dec 2026 16:36:48 +0000",
-    "last_checked_utc": "2026-12-24T01:15:39.886833+00:00",
+    "last_checked_utc": "2026-12-25T01:10:38.969063+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/230410/?format=rss",
     "mode": "rss",
     "error_streak": 0
   },
   "War Thunder": {
-    "fingerprint": "da1cbee7834a4de2bd4508c085282e7075d92b1792fa7f0f10080fa0654e7697",
-    "latest_title": "Update 2.63.0.32",
-    "latest_date": "Tue, 22 Dec 2026 14:57:32 +0000",
-    "last_checked_utc": "2026-12-24T01:15:40.269529+00:00",
+    "fingerprint": "26913b8e3a570150b24cd969586d82546b76e18a68fc25d3de4c0cdec3a14722",
+    "latest_title": "Update 2.63.0.42",
+    "latest_date": "Thu, 24 Dec 2026 11:44:37 +0000",
+    "last_checked_utc": "2026-12-25T01:10:39.207294+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/236390/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -534,7 +534,7 @@
     "fingerprint": "4e3a4d3406dfd0359d17c0d8d4be50bd8199dddf5eb05d17ca1d9546b274b9d7",
     "latest_title": "Star Wars Zero Company 1.2 Patch Notes",
     "latest_date": "Thu, 15 Oct 2026 15:26:12 +0000",
-    "last_checked_utc": "2026-12-24T01:15:40.561249+00:00",
+    "last_checked_utc": "2026-12-25T01:10:39.422410+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/2075800/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -543,7 +543,7 @@
     "fingerprint": "103ad0a6742ff1db517d4d3de0d8b430c132b2157036331619e9d9a7bc691f21",
     "latest_title": "Delta Force |  Season Aurora Streamer Rumble",
     "latest_date": "Thu, 17 Dec 2026 08:01:00 +0000",
-    "last_checked_utc": "2026-12-24T01:15:40.975206+00:00",
+    "last_checked_utc": "2026-12-25T01:10:39.589366+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/2507950/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -552,16 +552,16 @@
     "fingerprint": "7c96649c4350426bdac1be3527a8d4ac8392b5630924dbd66f09a93bc204753a",
     "latest_title": "Mortal Shell 2 v1.19 Update",
     "latest_date": "Fri, 18 Dec 2026 18:05:27 +0000",
-    "last_checked_utc": "2026-12-24T01:15:41.238338+00:00",
+    "last_checked_utc": "2026-12-25T01:10:39.722641+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/2584270/?format=rss",
     "mode": "rss",
     "error_streak": 0
   },
   "The Binding of Isaac: Rebirth": {
-    "fingerprint": "9c13cf19d31cdf0eda54a02e37672d36e19dd78ba64075bd29e664d8a08149c1",
+    "fingerprint": "d7e8ef21e401cf1e39c55f6cdb462e36af2c344ad1aa014c5c50b737e4a25587",
     "latest_title": "A Grand Day for a Repentance+ Update!",
     "latest_date": "Thu, 19 Nov 2026 23:05:52 +0000",
-    "last_checked_utc": "2026-12-24T01:15:41.543934+00:00",
+    "last_checked_utc": "2026-12-25T01:10:39.890641+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/250900/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -570,16 +570,16 @@
     "fingerprint": "5f484d71aad8dd9ce73e7242b193b80673804e4b737dbaecdfc651ec8522a3e0",
     "latest_title": "Build 42.23 Released",
     "latest_date": "Mon, 14 Dec 2026 14:41:53 +0000",
-    "last_checked_utc": "2026-12-24T01:15:41.847098+00:00",
+    "last_checked_utc": "2026-12-25T01:10:40.056469+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/108600/?format=rss",
     "mode": "rss",
     "error_streak": 0
   },
   "Aniimo": {
-    "fingerprint": "897c54d2fed8ba3368f6149de1d0956f05b4fe27be84b8453745bee30b54e2f9",
-    "latest_title": "December 24 Update Notes— Season 2: Echoes of the Singing Sea,Part I",
-    "latest_date": "Tue, 22 Dec 2026 07:15:48 +0000",
-    "last_checked_utc": "2026-12-24T01:15:42.136680+00:00",
+    "fingerprint": "e5fc7db25ee21623beab0bba5554f5587af12eee84cd1fc95009476b68a5b129",
+    "latest_title": "Aniimo 100-Day Launch Anniversary Song | Catching Feelings",
+    "latest_date": "Thu, 24 Dec 2026 12:02:24 +0000",
+    "last_checked_utc": "2026-12-25T01:10:40.178820+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/4126040/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -588,7 +588,7 @@
     "fingerprint": "62701db52e4169661e91972034d404a926051e60bcddea31adcf789324830c5e",
     "latest_title": "Hotfix 1.0.32",
     "latest_date": "Mon, 30 Nov 2026 14:52:30 +0000",
-    "last_checked_utc": "2026-12-24T01:15:42.549525+00:00",
+    "last_checked_utc": "2026-12-25T01:10:40.305838+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/892970/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -597,7 +597,7 @@
     "fingerprint": "9cf483632ebb9e8d054fd70083777a37ffe0ce7ecbaddd3411f9ec440d9ee32e",
     "latest_title": "WARDOGS | Minor Patch 0.3.3",
     "latest_date": "Thu, 10 Dec 2026 10:00:14 +0000",
-    "last_checked_utc": "2026-12-24T01:15:42.959419+00:00",
+    "last_checked_utc": "2026-12-25T01:10:40.460411+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/1867240/?format=rss",
     "mode": "rss",
     "error_streak": 0
@@ -606,16 +606,16 @@
     "fingerprint": "50f61342f3395ff08613c8ca14ce2408538a227daef88c6c0029ec73853197d2",
     "latest_title": "Patch 5.02 for The Witcher 3: Wild Hunt — Remastered is live!",
     "latest_date": "Thu, 26 Nov 2026 13:05:54 +0000",
-    "last_checked_utc": "2026-12-24T01:15:43.180002+00:00",
+    "last_checked_utc": "2026-12-25T01:10:40.605680+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/292030/?format=rss",
     "mode": "rss",
     "error_streak": 0
   },
   "AION 2": {
-    "fingerprint": "b84c3b13bd14400264bf67ebf3f4a8abf0967c3cb0b905105da7a8c169a22dad",
-    "latest_title": "[Notice] Patch Notes | December 23",
-    "latest_date": "Wed, 23 Dec 2026 08:02:43 +0000",
-    "last_checked_utc": "2026-12-24T01:15:43.460083+00:00",
+    "fingerprint": "408a1631d36759d75721740f9db5c518973d8de3922a66fdb758120f53c71482",
+    "latest_title": "[Notice] Update on Strengthened RMT Enforcement",
+    "latest_date": "Fri, 25 Dec 2026 00:00:04 +0000",
+    "last_checked_utc": "2026-12-25T01:10:40.711652+00:00",
     "last_source": "https://store.steampowered.com/feeds/news/app/3393110/?format=rss",
     "mode": "rss",
     "error_streak": 0

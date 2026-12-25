@@ -1667,6 +1667,14 @@
         "Marvel Rivals Version 20261217 Patch Notes"
       ],
       "url": "https://store.steampowered.com/news/app/2767030"
+    },
+    {
+      "date_detected": "2026-12-25T01:10:34.115122+00:00",
+      "article_date": "2026-12-24T08:41:42+00:00",
+      "titles": [
+        "Marvel Rivals Version 20261224 Patch Notes"
+      ],
+      "url": "https://store.steampowered.com/news/app/2767030"
     }
   ],
   "Battlefield 6": [
@@ -5377,6 +5385,14 @@
         "Update 2.63.0.32"
       ],
       "url": "https://store.steampowered.com/news/app/236390"
+    },
+    {
+      "date_detected": "2026-12-25T01:10:39.207227+00:00",
+      "article_date": "2026-12-24T11:44:37+00:00",
+      "titles": [
+        "Update 2.63.0.42"
+      ],
+      "url": "https://store.steampowered.com/news/app/236390"
     }
   ],
   "Hearthstone": [
@@ -6115,6 +6131,14 @@
       "article_date": "2026-12-23T08:02:43+00:00",
       "titles": [
         "[Notice] Patch Notes | December 23"
+      ],
+      "url": "https://store.steampowered.com/news/app/3393110"
+    },
+    {
+      "date_detected": "2026-12-25T01:10:40.711591+00:00",
+      "article_date": "2026-12-25T00:00:04+00:00",
+      "titles": [
+        "[Notice] Update on Strengthened RMT Enforcement"
       ],
       "url": "https://store.steampowered.com/news/app/3393110"
     }
